@@ -1,0 +1,481 @@
+{
+  "1-0-original-1": {
+    "start": "2026-12-29T19:00:06.686843+00:00",
+    "gpu": 3,
+    "end": "2026-12-29T19:26:25.636226+00:00",
+    "exit": 0,
+    "requests": 61,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-0-harbor-1": {
+    "start": "2026-12-29T19:00:06.687012+00:00",
+    "gpu": 5,
+    "end": "2026-12-29T19:25:29.733958+00:00",
+    "exit": 0,
+    "requests": 58,
+    "exceptions": [
+      [
+        11,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-1-original-1": {
+    "start": "2026-12-29T19:26:27.858774+00:00",
+    "gpu": 3,
+    "end": "2026-12-29T19:49:53.763756+00:00",
+    "exit": 0,
+    "requests": 57,
+    "exceptions": [
+      [
+        53,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-1-harbor-1": {
+    "start": "2026-12-29T19:26:27.859018+00:00",
+    "gpu": 2,
+    "end": "2026-12-29T19:49:31.961925+00:00",
+    "exit": 0,
+    "requests": 57,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-2-original-1": {
+    "start": "2026-12-29T19:49:55.120447+00:00",
+    "gpu": 0,
+    "end": "2026-12-29T20:07:26.671802+00:00",
+    "exit": 0,
+    "requests": 45,
+    "exceptions": [
+      [
+        24,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-2-harbor-1": {
+    "start": "2026-12-29T19:49:55.120600+00:00",
+    "gpu": 4,
+    "end": "2026-12-29T20:09:28.259849+00:00",
+    "exit": 0,
+    "requests": 55,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-3-original-1": {
+    "start": "2026-12-29T20:09:28.947145+00:00",
+    "gpu": 4,
+    "end": "2026-12-29T20:32:58.963865+00:00",
+    "exit": 0,
+    "requests": 61,
+    "exceptions": [
+      [
+        33,
+        "TimeoutError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-3-harbor-1": {
+    "start": "2026-12-29T20:09:28.947204+00:00",
+    "gpu": 2,
+    "end": "2026-12-29T20:34:26.692395+00:00",
+    "exit": 0,
+    "requests": 70,
+    "exceptions": [
+      [
+        31,
+        "RemoteDisconnected"
+      ],
+      [
+        57,
+        "SSLEOFError"
+      ],
+      [
+        64,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-4-original-1": {
+    "start": "2026-12-29T20:34:27.762024+00:00",
+    "gpu": 0,
+    "end": "2026-12-29T20:58:46.940938+00:00",
+    "exit": 0,
+    "requests": 66,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "1-4-harbor-1": {
+    "start": "2026-12-29T20:34:27.762225+00:00",
+    "gpu": 4,
+    "end": "2026-12-29T21:02:10.249856+00:00",
+    "exit": 0,
+    "requests": 61,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-0-original-1": {
+    "start": "2026-12-29T21:02:12.820509+00:00",
+    "gpu": 7,
+    "end": "2026-12-29T21:26:37.592799+00:00",
+    "exit": 0,
+    "requests": 61,
+    "exceptions": [
+      [
+        27,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-0-harbor-1": {
+    "start": "2026-12-29T21:02:12.820570+00:00",
+    "gpu": 3,
+    "end": "2026-12-29T21:28:09.598656+00:00",
+    "exit": 0,
+    "requests": 62,
+    "exceptions": [
+      [
+        49,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-1-original-1": {
+    "start": "2026-12-29T21:28:10.728453+00:00",
+    "gpu": 0,
+    "end": "2026-12-29T21:50:15.982083+00:00",
+    "exit": 0,
+    "requests": 62,
+    "exceptions": [
+      [
+        30,
+        "SSLEOFError"
+      ],
+      [
+        36,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-1-harbor-1": {
+    "start": "2026-12-29T21:28:10.728701+00:00",
+    "gpu": 7,
+    "end": "2026-12-29T21:50:27.910618+00:00",
+    "exit": 0,
+    "requests": 64,
+    "exceptions": [
+      [
+        6,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-2-original-1": {
+    "start": "2026-12-29T21:50:30.286790+00:00",
+    "gpu": 7,
+    "end": "2026-12-29T22:06:23.002694+00:00",
+    "exit": 1,
+    "requests": 0,
+    "exceptions": [],
+    "error": "RuntimeError"
+  },
+  "2-2-harbor-1": {
+    "start": "2026-12-29T21:50:30.286990+00:00",
+    "gpu": 2,
+    "end": "2026-12-29T22:11:02.081230+00:00",
+    "exit": 0,
+    "requests": 68,
+    "exceptions": [
+      [
+        36,
+        "RemoteDisconnected"
+      ],
+      [
+        40,
+        "RemoteDisconnected"
+      ],
+      [
+        56,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-2-original-2": {
+    "start": "2026-12-29T22:07:08.003717+00:00",
+    "gpu": 7,
+    "end": "2026-12-29T22:28:58.558642+00:00",
+    "exit": 0,
+    "requests": 66,
+    "exceptions": [
+      [
+        9,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-3-original-1": {
+    "start": "2026-12-29T22:29:00.003745+00:00",
+    "gpu": 4,
+    "end": "2026-12-29T22:53:03.020762+00:00",
+    "exit": 0,
+    "requests": 57,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-3-harbor-1": {
+    "start": "2026-12-29T22:29:00.004024+00:00",
+    "gpu": 6,
+    "end": "2026-12-29T22:52:16.522186+00:00",
+    "exit": 0,
+    "requests": 55,
+    "exceptions": [
+      [
+        34,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-4-original-1": {
+    "start": "2026-12-29T22:53:03.131105+00:00",
+    "gpu": 4,
+    "end": "2026-12-29T23:16:36.852854+00:00",
+    "exit": 0,
+    "requests": 52,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "2-4-harbor-1": {
+    "start": "2026-12-29T22:53:03.131251+00:00",
+    "gpu": 3,
+    "end": "2026-12-29T23:17:30.210298+00:00",
+    "exit": 0,
+    "requests": 72,
+    "exceptions": [
+      [
+        51,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-0-original-1": {
+    "start": "2026-12-29T23:17:30.286200+00:00",
+    "gpu": 0,
+    "end": "2026-12-29T23:41:32.677487+00:00",
+    "exit": 0,
+    "requests": 56,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-0-harbor-1": {
+    "start": "2026-12-29T23:17:30.286406+00:00",
+    "gpu": 2,
+    "end": "2026-12-29T23:41:33.949302+00:00",
+    "exit": 0,
+    "requests": 78,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-1-original-1": {
+    "start": "2026-12-29T23:41:34.035366+00:00",
+    "gpu": 2,
+    "end": "2026-12-29T23:56:04.318517+00:00",
+    "exit": 0,
+    "requests": 50,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-1-harbor-1": {
+    "start": "2026-12-29T23:41:34.035435+00:00",
+    "gpu": 0,
+    "end": "2026-12-30T00:06:42.966275+00:00",
+    "exit": 0,
+    "requests": 68,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-2-original-1": {
+    "start": "2026-12-30T00:06:43.043414+00:00",
+    "gpu": 0,
+    "end": "2026-12-30T00:30:35.734652+00:00",
+    "exit": 0,
+    "requests": 63,
+    "exceptions": [
+      [
+        43,
+        "RemoteDisconnected"
+      ],
+      [
+        52,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-2-harbor-1": {
+    "start": "2026-12-30T00:06:43.043642+00:00",
+    "gpu": 2,
+    "end": "2026-12-30T00:23:53.064151+00:00",
+    "exit": 0,
+    "requests": 44,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-3-original-1": {
+    "start": "2026-12-30T00:30:35.813574+00:00",
+    "gpu": 2,
+    "end": "2026-12-30T00:54:00.189889+00:00",
+    "exit": 0,
+    "requests": 59,
+    "exceptions": [
+      [
+        42,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-3-harbor-1": {
+    "start": "2026-12-30T00:30:35.813701+00:00",
+    "gpu": 0,
+    "end": "2026-12-30T00:55:13.757084+00:00",
+    "exit": 0,
+    "requests": 66,
+    "exceptions": [
+      [
+        44,
+        "SSLEOFError"
+      ],
+      [
+        63,
+        "SSLEOFError"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-4-original-1": {
+    "start": "2026-12-30T00:55:13.836966+00:00",
+    "gpu": 0,
+    "end": "2026-12-30T01:19:22.466479+00:00",
+    "exit": 0,
+    "requests": 59,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "3-4-harbor-1": {
+    "start": "2026-12-30T00:55:13.837020+00:00",
+    "gpu": 2,
+    "end": "2026-12-30T01:19:58.450808+00:00",
+    "exit": 0,
+    "requests": 61,
+    "exceptions": [
+      [
+        34,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "4-3-original-1": {
+    "start": "2026-12-30T01:19:58.554028+00:00",
+    "gpu": 2,
+    "end": "2026-12-30T01:43:57.625984+00:00",
+    "exit": 0,
+    "requests": 51,
+    "exceptions": [],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  },
+  "4-3-harbor-1": {
+    "start": "2026-12-30T01:19:58.554184+00:00",
+    "gpu": 0,
+    "end": "2026-12-30T01:44:14.121001+00:00",
+    "exit": 0,
+    "requests": 47,
+    "exceptions": [
+      [
+        30,
+        "RemoteDisconnected"
+      ]
+    ],
+    "params": [
+      "{\"max_tokens\": 8192, \"output_config\": {\"effort\": \"high\"}, \"stream\": true, \"thinking\": {\"display\": \"updates\", \"type\": \"adaptive\"}}"
+    ]
+  }
+}
